@@ -51,7 +51,7 @@ Backblaze:
     https://www.backblaze.com/blog/hard-drive-temperature-does-it-matter/
 
 Examples:
-```
+```py3status
 # show temperatures only
 hddtemp {
     format = 'HDD {format_hdd}'
